@@ -19,8 +19,7 @@ nav a {
   text-decoration: none;
   margin: 0 15px;
 
-nav a:hover 
-  text-decoration: underline;
+nav a:hover{ text-decoration: underline;}
 
 
  Main content 
